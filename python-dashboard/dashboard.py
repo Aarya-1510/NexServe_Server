@@ -246,7 +246,7 @@ with st.sidebar:
     st.divider()
 
     st.markdown("### Connection")
-    st.caption("Target: localhost:3000")
+    st.caption("Target: https://nexserve-server.onrender.com/")
 
     st.markdown("""
         <div class="small-note">
