@@ -7,7 +7,7 @@ const path = require("path");
 const { randomUUID } = require("crypto");
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 
 const DATA_DIR = __dirname;
 
@@ -614,11 +614,11 @@ app.use((err, req, res, next) => {
 // START SERVER
 // ==========================================
 
-const server = app.listen(PORT, () => {
+const server = app.listen(PORT, "0.0.0.0", () => {
 
     console.log("--------------------------------");
     console.log("NexServe Server Started");
-    console.log(`Server URL: http://localhost:${PORT}`);
+    console.log(`Server Port: ${PORT}`);
     console.log("--------------------------------");
 
 });
