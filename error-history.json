@@ -1,0 +1,29 @@
+[
+  {
+    "errorId": "64a583dc-6371-46e5-a83a-05fd4f26251e",
+    "requestId": "6063ea69-712d-439a-836e-6e1ce8a20f88",
+    "timestamp": "2026-12-30T14:58:05.664Z",
+    "method": "GET",
+    "url": "/error-test",
+    "statusCode": 500,
+    "message": "HTTP 500 response"
+  },
+  {
+    "errorId": "eccae8b7-9d42-478e-aee5-9ca5acff85bc",
+    "requestId": "f643beee-2646-440f-9a31-8d28c72f82d6",
+    "timestamp": "2026-12-30T14:58:14.565Z",
+    "method": "GET",
+    "url": "/invalid-route",
+    "statusCode": 404,
+    "message": "HTTP 404 response"
+  },
+  {
+    "errorId": "41553f5e-a0ac-4699-8206-e3db9671edbf",
+    "requestId": "4f4d678e-62bc-4a96-a554-8ffe8a0df265",
+    "timestamp": "2026-12-31T08:37:17.800Z",
+    "method": "GET",
+    "url": "/",
+    "statusCode": 404,
+    "message": "HTTP 404 response"
+  }
+]

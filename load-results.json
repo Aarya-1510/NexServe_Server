@@ -1,0 +1,108 @@
+[
+  {
+    "date": "12/24/2026, 7:46:34 PM",
+    "totalRequests": 100,
+    "successfulRequests": 100,
+    "failedRequests": 0,
+    "averageResponseTime": "62.45",
+    "totalExecutionTime": "123.86",
+    "requestsPerSecond": "807.37"
+  },
+  {
+    "date": "12/24/2026, 7:56:05 PM",
+    "totalRequests": 50,
+    "successfulRequests": 50,
+    "failedRequests": 0,
+    "averageResponseTime": "74.90",
+    "totalExecutionTime": "184.12",
+    "requestsPerSecond": "271.56"
+  },
+  {
+    "date": "12/24/2026, 7:56:26 PM",
+    "totalRequests": 10,
+    "successfulRequests": 10,
+    "failedRequests": 0,
+    "averageResponseTime": "52.27",
+    "totalExecutionTime": "139.39",
+    "requestsPerSecond": "71.74"
+  },
+  {
+    "date": "12/24/2026, 7:56:46 PM",
+    "totalRequests": 75,
+    "successfulRequests": 75,
+    "failedRequests": 0,
+    "averageResponseTime": "95.22",
+    "totalExecutionTime": "194.93",
+    "requestsPerSecond": "384.76"
+  },
+  {
+    "date": "12/25/2026, 12:22:22 PM",
+    "totalRequests": 75,
+    "successfulRequests": 0,
+    "failedRequests": 75,
+    "failurePercentage": "100.00",
+    "averageResponseTime": "NaN",
+    "totalExecutionTime": "168.16",
+    "requestsPerSecond": "446.01"
+  },
+  {
+    "date": "12/25/2026, 12:24:47 PM",
+    "totalRequests": 75,
+    "successfulRequests": 0,
+    "failedRequests": 75,
+    "failurePercentage": "100.00",
+    "averageResponseTime": "NaN",
+    "totalExecutionTime": "110.34",
+    "requestsPerSecond": "679.74"
+  },
+  {
+    "date": "12/25/2026, 12:27:25 PM",
+    "totalRequests": 75,
+    "successfulRequests": 75,
+    "failedRequests": 0,
+    "failurePercentage": "0.00",
+    "averageResponseTime": "139.50",
+    "totalExecutionTime": "233.29",
+    "requestsPerSecond": "321.49"
+  },
+  {
+    "date": "12/25/2026, 12:31:08 PM",
+    "totalRequests": 100,
+    "successfulRequests": 100,
+    "failedRequests": 0,
+    "failurePercentage": "0.00",
+    "averageResponseTime": "72.03",
+    "totalExecutionTime": "185.32",
+    "requestsPerSecond": "539.60"
+  },
+  {
+    "date": "12/30/2026, 9:03:42 AM",
+    "totalRequests": 100,
+    "successfulRequests": 0,
+    "failedRequests": 100,
+    "failurePercentage": "100.00",
+    "averageResponseTime": "0.00",
+    "totalExecutionTime": "107.33",
+    "requestsPerSecond": "0.00"
+  },
+  {
+    "date": "12/30/2026, 8:18:30 PM",
+    "totalRequests": 100,
+    "successfulRequests": 100,
+    "failedRequests": 0,
+    "failurePercentage": "0.00",
+    "averageResponseTime": "140.91",
+    "totalExecutionTime": "271.66",
+    "requestsPerSecond": "368.10"
+  },
+  {
+    "date": "12/30/2026, 8:47:11 PM",
+    "totalRequests": 100,
+    "successfulRequests": 100,
+    "failedRequests": 0,
+    "failurePercentage": "0.00",
+    "averageResponseTime": "121.33",
+    "totalExecutionTime": "273.47",
+    "requestsPerSecond": "365.67"
+  }
+]

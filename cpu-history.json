@@ -1,0 +1,402 @@
+[
+  {
+    "timestamp": "2026-12-31T09:12:45.465Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:12:50.468Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:12:55.470Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:13:00.482Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:13:05.493Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:13:10.507Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:13:15.518Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:13:20.529Z",
+    "cpuUsage": 1.26
+  },
+  {
+    "timestamp": "2026-12-31T09:13:25.531Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:13:30.542Z",
+    "cpuUsage": 1.54
+  },
+  {
+    "timestamp": "2026-12-31T09:13:35.548Z",
+    "cpuUsage": 0.94
+  },
+  {
+    "timestamp": "2026-12-31T09:13:40.548Z",
+    "cpuUsage": 0.94
+  },
+  {
+    "timestamp": "2026-12-31T09:13:45.549Z",
+    "cpuUsage": 0.62
+  },
+  {
+    "timestamp": "2026-12-31T09:13:50.559Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:13:55.572Z",
+    "cpuUsage": 0.64
+  },
+  {
+    "timestamp": "2026-12-31T09:14:00.587Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:14:05.601Z",
+    "cpuUsage": 0.94
+  },
+  {
+    "timestamp": "2026-12-31T09:14:10.603Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:14:15.603Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:14:20.619Z",
+    "cpuUsage": 0.62
+  },
+  {
+    "timestamp": "2026-12-31T09:14:25.628Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:14:30.631Z",
+    "cpuUsage": 0.64
+  },
+  {
+    "timestamp": "2026-12-31T09:14:35.638Z",
+    "cpuUsage": 0.62
+  },
+  {
+    "timestamp": "2026-12-31T09:14:40.650Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:14:45.655Z",
+    "cpuUsage": 0.96
+  },
+  {
+    "timestamp": "2026-12-31T09:14:50.663Z",
+    "cpuUsage": 0.6
+  },
+  {
+    "timestamp": "2026-12-31T09:14:55.678Z",
+    "cpuUsage": 0.64
+  },
+  {
+    "timestamp": "2026-12-31T09:15:00.694Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:15:05.705Z",
+    "cpuUsage": 0.62
+  },
+  {
+    "timestamp": "2026-12-31T09:15:10.716Z",
+    "cpuUsage": 0.62
+  },
+  {
+    "timestamp": "2026-12-31T09:15:15.727Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:15:20.735Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:15:25.736Z",
+    "cpuUsage": 0.62
+  },
+  {
+    "timestamp": "2026-12-31T09:15:30.741Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:15:35.748Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:15:40.762Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:15:45.770Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:15:50.783Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:15:55.790Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:16:00.800Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:05.806Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:10.812Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:15.826Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:20.839Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:25.844Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:30.849Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:16:35.857Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:40.869Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:45.879Z",
+    "cpuUsage": 0.96
+  },
+  {
+    "timestamp": "2026-12-31T09:16:50.881Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:16:55.886Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:17:00.899Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:17:05.901Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:17:10.911Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:17:15.922Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:17:20.933Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:17:25.937Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:17:30.946Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:17:35.955Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:17:40.958Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:17:45.972Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:17:50.973Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:17:55.979Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:18:00.985Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:18:05.991Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:18:11.003Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:18:16.015Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:18:21.021Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:18:26.029Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:18:31.029Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:18:36.042Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:18:41.043Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:18:46.050Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:18:51.053Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:18:56.068Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:19:01.078Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:19:06.079Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:19:11.083Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:19:16.084Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:19:21.097Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:19:26.104Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:19:31.107Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:19:36.121Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:19:41.132Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:19:46.142Z",
+    "cpuUsage": 0.62
+  },
+  {
+    "timestamp": "2026-12-31T09:19:51.155Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:19:56.165Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:20:01.176Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:20:06.191Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:20:11.193Z",
+    "cpuUsage": 0.3
+  },
+  {
+    "timestamp": "2026-12-31T09:20:16.204Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:20:21.210Z",
+    "cpuUsage": 0.62
+  },
+  {
+    "timestamp": "2026-12-31T09:20:26.225Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:20:31.228Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:20:36.234Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:20:41.238Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:20:46.251Z",
+    "cpuUsage": 0.94
+  },
+  {
+    "timestamp": "2026-12-31T09:20:51.266Z",
+    "cpuUsage": 0
+  },
+  {
+    "timestamp": "2026-12-31T09:20:56.276Z",
+    "cpuUsage": 0.32
+  },
+  {
+    "timestamp": "2026-12-31T09:21:01.288Z",
+    "cpuUsage": 0
+  }
+]
