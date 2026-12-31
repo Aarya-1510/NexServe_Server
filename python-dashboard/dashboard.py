@@ -16,7 +16,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-SERVER_URL = "http://localhost:3000"
+SERVER_URL = "https://nexserve-server.onrender.com"
 
 # =====================================================
 # CUSTOM DESIGN
